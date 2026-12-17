@@ -6,7 +6,7 @@ edition = "2021"
 rust-version = "1.95"
 description = "Salvo handler for static-files embedded resources."
 license = "Unlicense OR MIT"
-repository = "https://github.com/kilork/static-files-salvo"
+repository = "https://github.com/static-files-rs/static-files-salvo"
 keywords = ["salvo", "http", "web", "static"]
 categories = ["web-programming::http-server"]
 

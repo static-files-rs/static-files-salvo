@@ -62,7 +62,7 @@ The root `goal` handles `/`, while the `{**rest}` child route sends nested asset
 
 ## Runnable example
 
-The full demo lives in [`examples/demo`](https://github.com/kilork/static-files-salvo/tree/main/examples/demo):
+The full demo lives in [`examples/demo`](https://github.com/static-files-rs/static-files-salvo/tree/main/examples/demo):
 
 ```bash
 cd examples/demo

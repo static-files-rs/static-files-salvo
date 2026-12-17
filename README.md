@@ -1,11 +1,11 @@
 # static-files-salvo
 
-Salvo handler integration for embedding and serving [`static-files`](https://crates.io/crates/static-files) resources.
+[Salvo](https://docs.rs/salvo/1.3/salvo/) handler integration for embedding and serving [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) resources.
 
 ## Features
 
 - Embeds static assets at compile time using `static-files` and `build.rs`.
-- Implements `salvo::Handler` for direct router registration.
+- Implements [`salvo::Handler`](https://docs.rs/salvo/1.3/salvo/trait.Handler.html) for direct router registration.
 - ETag/conditional request handling, `GET`/`HEAD`, index resolution, and SPA fallback.
 - Explicit `static-files` 0.2/0.3 compatibility features.
 
@@ -14,11 +14,11 @@ Salvo handler integration for embedding and serving [`static-files`](https://cra
 ```toml
 [dependencies]
 salvo = "1.3"
-static-files = "0.3.2"
+static-files = "0.3.3"
 static-files-salvo = "1.3"
 
 [build-dependencies]
-static-files = "0.3.2"
+static-files = "0.3.3"
 ```
 
 For `static-files` 0.2 compatibility:
@@ -88,7 +88,7 @@ curl -i -X POST http://127.0.0.1:8080/       # 405 Method Not Allowed
 
 ## Version compatibility
 
-- Crate version tracks the `salvo` line (`1.3.x` for `salvo` `1.3.x`).
+- Crate version tracks the [`salvo`](https://docs.rs/salvo/1.3/salvo/) line (`1.3.x` for [`salvo`](https://docs.rs/salvo/1.3/salvo/) `1.3.x`).
 - Default feature: `static-files-03`; optional legacy feature: `static-files-02`.
 - New incompatible `static-files` lines are additive features; changing defaults or removing a line is a breaking version change.
 

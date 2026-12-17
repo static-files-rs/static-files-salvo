@@ -14,11 +14,11 @@ Salvo handler integration for embedding and serving [`static-files`](https://cra
 ```toml
 [dependencies]
 salvo = "1.3"
-static-files = "0.3.1"
+static-files = "0.3.2"
 static-files-salvo = "1.3"
 
 [build-dependencies]
-static-files = "0.3.1"
+static-files = "0.3.2"
 ```
 
 For `static-files` 0.2 compatibility:
